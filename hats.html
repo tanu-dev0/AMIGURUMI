@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hats - Loopique</title>
+    <link rel="stylesheet" href="./styles/scarves.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Loopique</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./cart1.html">🛒 My Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">🔑 Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="favorites.html">❤️ Favourites</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Section -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Hats Collection 🧣</h2>
+        <div class="row">
+            
+            <!-- Product 1 -->
+            <div class="col-md-4">
+                <div class="card position-relative">
+                    <img src="./images/scarf1.jpg" class="card-img-top" alt="Scarf">
+                    <button class="btn btn-light position-absolute top-0 end-0 m-2" onclick="addToFavorites()">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <div class="card-body">
+                        <h5 class="card-title">Daffodil Sun Hat</h5>
+                        <p class="card-text">$18.99</p>
+                        <p class="text-muted">Expected Delivery: 3-5 days</p>
+                        <button class="btn btn-primary add-to-cart" onclick="window.location.href='cart1.html'">🛒 Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-4">
+                <div class="card position-relative">
+                    <img src="./images/scarf2.jpg" class="card-img-top" alt="Scarf">
+                    <button class="btn btn-light position-absolute top-0 end-0 m-2" onclick="addToFavorites()">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <div class="card-body">
+                        <h5 class="card-title">Crochet Lamb Hat </h5>
+                        <p class="card-text">$22.99</p>
+                        <p class="text-muted">Expected Delivery: 4-6 days</p>
+                        <button class="btn btn-primary add-to-cart" onclick="window.location.href='cart1.html'">🛒 Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-4">
+                <div class="card position-relative">
+                    <img src="./images/scarf3.jpg" class="card-img-top" alt="Scarf">
+                    <button class="btn btn-light position-absolute top-0 end-0 m-2" onclick="addToFavorites()">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <div class="card-body">
+                        <h5 class="card-title">Dinosaur Spike Hat</h5>
+                        <p class="card-text">$24.99</p>
+                        <p class="text-muted">Expected Delivery: 5-7 days</p>
+                        <button class="btn btn-primary add-to-cart" onclick="window.location.href='cart1.html'">🛒 Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center py-3">
+        <p class="mb-0">© 2025 Soft & Sassy Crochet. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function addToFavorites() {
+            alert("Added to favorites! ❤️");
+        }
+    </script>
+
+</body>
+</html>

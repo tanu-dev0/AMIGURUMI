@@ -1,0 +1,79 @@
+:root {
+    --color-background: #ead0ca; 
+    --color-primary: #fde9e9;  
+    --color-accent: #e3ae9e;     
+    --color-text: #cd9a9a;      
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar Styling */
+.nav-link {
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 18px; /* Bigger text */
+}
+
+.nav-link:hover {
+    color: var(--color-accent);
+}
+
+/* FAQ Section */
+.faq-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.faq-title {
+    font-size: 36px; /* Bigger title */
+    font-weight: bold;
+    color: var(--color-text);
+}
+
+.faq-subtitle {
+    font-size: 20px; /* Bigger subtitle */
+    margin-bottom: 40px;
+    color: var(--color-text);
+}
+
+.faq-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.faq-item {
+    width: 100%;
+    max-width: 500px;
+    background: var(--color-primary);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    text-align: left;
+    transition: transform 0.2s ease-in-out;
+}
+
+.faq-item:hover {
+    transform: scale(1.05);
+}
+
+.faq-item h6 {
+    font-size: 22px; /* Bigger questions */
+    font-weight: bold;
+    color: var(--color-text);
+}
+
+.faq-item p {
+    font-size: 18px; /* Bigger answers */
+    color: var(--color-text);
+    line-height: 1.6;
+}

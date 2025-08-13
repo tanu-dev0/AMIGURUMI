@@ -1,0 +1,140 @@
+:root {
+    --color-background: #f7ebe8;
+    --color-primary: #e9b9b29a ; 
+    --color-accent:  #d9afa2;   
+    --color-text:      #b46e6e;   
+    --color-danger: #ff4081; /* A hot danger color */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 16px;
+}
+
+/* Shared container for both Sign-In & Sign-Up */
+.auth-container {
+    background: var(--color-primary);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+    max-width: 380px;
+    border: 3px solid var(--color-accent);
+    transition: transform 0.3s ease-in-out;
+}
+
+.auth-container:hover {
+    transform: translateY(-10px);  /* Bouncy hover effect */
+}
+
+h2 {
+    font-weight: 700;
+    color: var(--color-text);
+    font-size: 28px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+p {
+    font-size: 14px;
+    color: var(--color-text);
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 2px solid var(--color-accent);
+    border-radius: 8px;
+    font-size: 16px;
+    background: #FFF;
+    color: var(--color-text);
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: var(--color-danger);
+    outline: none;
+    box-shadow: 0 0 10px var(--color-danger);
+}
+
+button {
+    background-color: var(--color-accent);
+    color: white;
+    border: none;
+    padding: 16px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: var(--color-danger);
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.switch-link {
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+.switch-link a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.switch-link a:hover {
+    color: var(--color-danger);
+    text-decoration: underline;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+    color: var(--color-danger);
+}
+
+/* Shake animation for invalid inputs */
+@keyframes shake {
+    0% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    100% { transform: translateX(0); }
+}
+
+input:invalid {
+    animation: shake 0.4s ease-in-out forwards;
+}

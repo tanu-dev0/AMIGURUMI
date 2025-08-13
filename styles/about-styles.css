@@ -1,0 +1,91 @@
+:root {
+    --color-background: #ead0ca; 
+    --color-primary: #fde9e9;  
+    --color-accent: #e3ae9e;     
+    --color-text: #cd9a9a;      
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar Styling */
+.nav-link {
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 18px; /* Bigger text */
+}
+
+.nav-link:hover {
+    color: var(--color-accent);
+}
+
+/* About Us Section */
+.about-container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.about-title {
+    font-size: 38px; /* Bigger title */
+    font-weight: bold;
+    color: var(--color-text);
+}
+
+.about-subtitle {
+    font-size: 22px; /* Bigger subtitle */
+    margin-bottom: 40px;
+    color: var(--color-text);
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.about-image {
+    width: 350px; /* Bigger Image */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+    max-width: 550px;
+    text-align: left;
+}
+
+.about-text h5 {
+    font-size: 26px; /* Bigger headings */
+    font-weight: bold;
+    color: var(--color-text);
+    margin-top: 20px;
+}
+
+.about-text p {
+    font-size: 18px; /* Bigger text */
+    color: var(--color-text);
+    line-height: 1.8;
+}
+
+.about-text ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.about-text ul li {
+    font-size: 18px; /* Bigger list items */
+    color: var(--color-text);
+    padding: 8px 0;
+}
+
+

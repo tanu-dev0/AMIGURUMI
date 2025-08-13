@@ -1,0 +1,314 @@
+/* 
+:root {
+    --color-background: #F7F3EC; 
+    --color-primary: #E1CFC2;   
+    --color-accent: #D1AFA5;    
+    --color-text: var(--dynamic-text-color, #5A5A5A);
+} */
+
+:root {
+    --color-background: #f7ebe8; 
+    --color-primary: #e9b9b29a;  
+    --color-accent: #d9afa2;     
+    --color-text: #9c6565;      
+}
+:root {
+    --font-heading-weight: 600;
+}
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+h2, h3, p {
+    color: var(--color-text) !important;
+}
+
+
+
+/* Header */
+header {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    padding: 0 20px; /* Adds slight spacing on both sides */
+    border-bottom: 2px solid var(--color-accent);
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Ensures elements spread properly */
+    width: 100%; /* Stretches full width */
+    max-width: none; /* Removes previous width restriction */
+}
+
+.why-choose-us, .featured-products {
+    background-color: inherit !important; /* Forces it to use the body's background */
+    padding: 40px 20px; /* Keeps spacing clean */
+}
+
+
+
+
+/* Navbar */
+.nav .nav-link {
+    color: var(--color-text);
+    font-weight: 500;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav .nav-link:hover {
+    color: var(--color-accent);
+}
+
+.container-fluid {
+    padding: 0;
+    margin: 0;
+}
+/* Logo Styling */
+.logo-img {
+    width: 120px;  /* Adjust width */
+    height: auto;  /* Keep aspect ratio */
+}
+
+/* Keep Navbar Balanced */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+}
+/* Logo Styling */
+.logo-img {
+    width: 120px;  /* Adjust width */
+    height: auto;  /* Keep aspect ratio */
+}
+
+/* Navbar Centering */
+nav {
+    flex-grow: 1;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transition: background 0.3s ease-in-out, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #C89B93;
+    border-color: #C89B93;
+    transform: scale(1.05);
+}
+
+.btn-outline-primary {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--color-accent);
+    color: white;
+}
+
+/* Categories */
+.categories {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.circle-image-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    list-style: none;
+}
+
+.circle-image-list li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.circle-category {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-accent);
+    transition: transform 0.3s ease-in-out;
+}
+
+.circle-category:hover {
+    transform: scale(1.1);
+}
+
+.circle-image-list p {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--color-text);
+    margin-top: 10px;
+}
+
+/* Featured Products */
+.featured-products .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.featured-products .card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.featured-products .btn {
+    align-self: center;
+    width: 100%;
+    max-width: 150px;
+}
+
+.card {
+    max-width: 250px;
+    font-size: 14px;
+}
+
+.card-img-top {
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Reviews Section */
+.reviews-section {
+    background-color: var(--color-primary);
+    padding: 40px 20px;
+    border-radius: 10px;
+    color: var(--color-text);
+}
+
+.review-card {
+    max-width: 600px;
+    margin: auto;
+}
+
+.review-text {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--color-text);
+}
+
+.reviewer-name {
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--color-text);
+}
+
+/* Why Choose Us Section */
+.featurette {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.featurette.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.featurette-image {
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+.social-icons a {
+    color: var(--color-text);
+    margin: 0 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--color-accent);
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+.why-choose-us, .featured-products {
+    background-color: var(--color-background); /* Matches the site background */
+    padding: 40px 20px; /* Keeps it neat */
+}
+/* button:focus,
+a:focus {
+    outline: none;
+    box-shadow: none;
+} */
+a {
+    text-decoration: none;
+    color: inherit; /* Keeps the color same as the button */
+}
+/* a {
+    display: inline-block;
+} */

@@ -1,0 +1,44 @@
+:root {
+    --color-background: #ead0ca; 
+    --color-primary: #fde9e9;  
+    --color-accent: #e3ae9e;     
+    --color-text: #cd9a9a;      
+    --color-danger: #ff4081;
+  }
+  
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .btn-accent {
+    background-color: var(--color-accent);
+    color: white;
+    border: none;
+    font-weight: 600;
+  }
+  
+  .btn-accent:hover {
+    background-color: var(--color-danger);
+  }
+  
+  .product-card {
+    border: 2px solid var(--color-accent);
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background-color: white;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .product-card img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    height: 250px;
+    object-fit: cover;
+  }
+  

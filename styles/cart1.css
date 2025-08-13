@@ -1,0 +1,103 @@
+:root {
+    --color-background: #f7ebe8; 
+    --color-primary: #e9b9b29a;  
+    --color-accent: #d9afa2;     
+    --color-text: #9c6565;    
+    --color-danger: #ff4081;  
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+}
+
+/* Buttons (copied from Home Page) */
+.btn-primary {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transition: background 0.3s ease-in-out, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #C89B93;
+    border-color: #C89B93;
+    transform: scale(1.05);
+}
+
+.btn-outline-primary {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--color-accent);
+    color: white;
+}
+
+/* Cart Item Style */
+.cart-item {
+    border: 2px solid var(--color-accent);
+    border-radius: 12px;
+    background: white;
+    padding: 16px;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.cart-item:hover {
+    transform: scale(1.01);
+}
+
+.cart-item img {
+    max-width: 100px;
+    border-radius: 8px;
+}
+
+/* Delivery Date */
+.delivery-date {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--color-text);
+    margin-top: 6px;
+}
+
+/* Summary Box */
+.summary-card {
+    background-color: var(--color-primary);
+    border: 2px solid var(--color-accent);
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--color-text);
+}
+
+.summary-card h4 {
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 15px;
+}
+
+/* Heart Icon for Favorite */
+.favorite-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: var(--color-danger);
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.favorite-icon:hover {
+    transform: scale(1.2);
+}
